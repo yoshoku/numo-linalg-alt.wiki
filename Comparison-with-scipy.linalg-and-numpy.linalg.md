@@ -1,4 +1,4 @@
-| scipy.linalg | numpy.linalg | numo-linalg.alt |
+| scipy.linalg | numpy.linalg | numo-linalg-alt |
 | ---------- | ---------- | ---------- |
 | | | dot |
 | | | cho_inv |

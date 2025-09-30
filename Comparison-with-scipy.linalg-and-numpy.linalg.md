@@ -1,0 +1,116 @@
+| scipy.linalg | numpy.linalg | numo-linalg.alt |
+| ---------- | ---------- | ---------- |
+| | | dot |
+| | | cho_inv |
+| | | lu_inv |
+| | multi_dot | |
+| | vec_dot | |
+| | matmul | matmul |
+| | tensordot | |
+| | matrix_power | matrix_power |
+| | cross | |
+| | outer | |
+| | norm | norm |
+| | matrix_norm | |
+| | vector_norm | |
+| | cond | cond |
+| | matrix_rank | matrix_rank |
+| | slogdet | slogdet |
+| | trace | |
+| | tensorsolve | |
+| | tensorinv | |
+| | diagonal | |
+| | matrix_transpose | |
+| inv | inv | inv |
+| solve | solve | solve |
+| solve_banded | | |
+| solveh_banded | | |
+| solve_circulant | | |
+| solve_triangular | | solve_triangular |
+| solve_toeplitz | | |
+| matmul_toeplitz | | |
+| det | det | det |
+| norm | norm | |
+| lstsq | lstsq | lstsq |
+| pinv | pinv | pinv |
+| pinvh | | |
+| kron | | |
+| khatri_rao | | |
+| orthogonal_procrustes | | |
+| matrix_balance | | |
+| subspace_angles | | |
+| bandwidth | | |
+| issymmetric | | |
+| ishermitian | | |
+| eig | eig | eig |
+| eigvals | eigvals | eigvals |
+| eigh | eigh | eigh |
+| eigvalsh | eigvalsh | eigvalsh |
+| eig_banded | | |
+| eigvals_banded | | |
+| eigh_tridiagonal | | |
+| eigvalsh_tridiagonal | | |
+| lu | | lu |
+| lu_factor | | lu_fact |
+| lu_solve | | lu_solv |
+| svd | svd | svd |
+| svdvals | svdvals | svdvals |
+| diagsvd | | |
+| orth | | orth |
+| null_space | | null_space |
+| ldl | | ldl |
+| cholesky | cholesky | cholesky |
+| cholesky_banded | | |
+| cho_factor | | cho_fact |
+| cho_solve | | cho_solve |
+| cho_solve_banded | | |
+| polar | | |
+| qr | qr | qr |
+| qr_multiply | | |
+| qr_update | | |
+| qr_delete | | |
+| qr_insert | | |
+| rq | | |
+| qz | | |
+| ordqz | | |
+| schur | | |
+| rsf2csf | | |
+| hessenberg | | |
+| cdf2rdf | | |
+| cossin | | |
+| expm | | expm |
+| logm | | |
+| cosm | | |
+| sinm | | |
+| tanm | | |
+| coshm | | |
+| sinhm | | |
+| tanhm | | |
+| signm | | |
+| sqrtm | | |
+| funm | | |
+| expm_frechet | | |
+| expm_cond | | |
+| fractional_matrix_power | | |
+| solve_sylvester | | |
+| solve_continuous_are | | |
+| solve_discrete_are | | |
+| solve_continuous_lyapunov | | |
+| solve_discrete_lyapunov | | |
+| clarkson_woodruff_transform | | |
+| block_diag | | |
+| circulant | | |
+| companion | | |
+| convolution_matrix | | |
+| dft | | |
+| fiedler | | |
+| fiedler_companion | | |
+| hadamard | | |
+| hankel | | |
+| helmert | | |
+| hilbert | | |
+| invhilbert | | |
+| leslie | | |
+| pascal | | |
+| invpascal | | |
+| toeplitz | | |

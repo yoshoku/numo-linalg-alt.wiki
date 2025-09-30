@@ -10,7 +10,6 @@
 | | matrix_power | matrix_power |
 | | cross | |
 | | outer | |
-| | norm | norm |
 | | matrix_norm | |
 | | vector_norm | |
 | | cond | cond |
@@ -30,7 +29,7 @@
 | solve_toeplitz | | |
 | matmul_toeplitz | | |
 | det | det | det |
-| norm | norm | |
+| norm | norm | norm |
 | lstsq | lstsq | lstsq |
 | pinv | pinv | pinv |
 | pinvh | | |

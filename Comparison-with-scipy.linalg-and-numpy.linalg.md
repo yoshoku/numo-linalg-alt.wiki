@@ -33,7 +33,7 @@
 | lstsq | lstsq | lstsq |
 | pinv | pinv | pinv |
 | pinvh | | |
-| kron | | |
+| kron | (numpy.kron) | (Numo::NArray.kron) |
 | khatri_rao | | |
 | orthogonal_procrustes | | |
 | matrix_balance | | |

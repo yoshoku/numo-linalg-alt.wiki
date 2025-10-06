@@ -35,7 +35,7 @@
 | pinvh | | |
 | kron | (numpy.kron) | (Numo::NArray.kron) |
 | khatri_rao | | |
-| orthogonal_procrustes | | |
+| orthogonal_procrustes | | orthogonal_procrustes |
 | matrix_balance | | |
 | subspace_angles | | |
 | bandwidth | | |
@@ -63,7 +63,7 @@
 | cho_factor | | cho_fact |
 | cho_solve | | cho_solve |
 | cho_solve_banded | | |
-| polar | | |
+| polar | | polar |
 | qr | qr | qr |
 | qr_multiply | | |
 | qr_update | | |
@@ -72,15 +72,15 @@
 | rq | | |
 | qz | | |
 | ordqz | | |
-| schur | | |
+| schur | | schur |
 | rsf2csf | | |
 | hessenberg | | |
 | cdf2rdf | | |
 | cossin | | |
 | expm | | expm |
 | logm | | |
-| cosm | | |
-| sinm | | |
+| cosm | | cosm |
+| sinm | | sinm |
 | tanm | | |
 | coshm | | |
 | sinhm | | |

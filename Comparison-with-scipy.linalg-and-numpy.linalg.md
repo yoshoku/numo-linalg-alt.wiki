@@ -69,8 +69,8 @@
 | qr_update | | |
 | qr_delete | | |
 | qr_insert | | |
-| rq | | |
-| qz | | |
+| rq | | rq |
+| qz | | qz |
 | ordqz | | |
 | schur | | schur |
 | rsf2csf | | |
@@ -81,7 +81,7 @@
 | logm | | |
 | cosm | | cosm |
 | sinm | | sinm |
-| tanm | | |
+| tanm | | tanm |
 | coshm | | |
 | sinhm | | |
 | tanhm | | |

@@ -36,7 +36,7 @@
 | kron | (numpy.kron) | (Numo::NArray.kron) |
 | khatri_rao | | |
 | orthogonal_procrustes | | orthogonal_procrustes |
-| matrix_balance | | |
+| matrix_balance | | matrix_balance |
 | subspace_angles | | |
 | bandwidth | | |
 | issymmetric | | |

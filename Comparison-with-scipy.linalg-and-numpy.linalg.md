@@ -74,7 +74,7 @@
 | ordqz | | |
 | schur | | schur |
 | rsf2csf | | |
-| hessenberg | | |
+| hessenberg | | hessenberg |
 | cdf2rdf | | |
 | cossin | | |
 | expm | | expm |
@@ -82,9 +82,9 @@
 | cosm | | cosm |
 | sinm | | sinm |
 | tanm | | tanm |
-| coshm | | |
-| sinhm | | |
-| tanhm | | |
+| coshm | | coshm |
+| sinhm | | sinhm |
+| tanhm | | tanhm |
 | signm | | |
 | sqrtm | | |
 | funm | | |

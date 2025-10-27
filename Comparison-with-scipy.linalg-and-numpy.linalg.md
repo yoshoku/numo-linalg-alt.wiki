@@ -1,25 +1,7 @@
+## Basics
+
 | scipy.linalg | numpy.linalg | numo-linalg-alt |
 | ---------- | ---------- | ---------- |
-| | | dot |
-| | | cho_inv |
-| | | lu_inv |
-| | multi_dot | |
-| | vec_dot | |
-| | matmul | matmul |
-| | tensordot | |
-| | matrix_power | matrix_power |
-| | cross | |
-| | outer | |
-| | matrix_norm | |
-| | vector_norm | |
-| | cond | cond |
-| | matrix_rank | matrix_rank |
-| | slogdet | slogdet |
-| | trace | |
-| | tensorsolve | |
-| | tensorinv | |
-| | diagonal | |
-| | matrix_transpose | |
 | inv | inv | inv |
 | solve | solve | solve |
 | solve_banded | | |
@@ -41,6 +23,11 @@
 | bandwidth | | |
 | issymmetric | | |
 | ishermitian | | |
+
+## Eigenvalue Problems
+
+| scipy.linalg | numpy.linalg | numo-linalg-alt |
+| ---------- | ---------- | ---------- |
 | eig | eig | eig |
 | eigvals | eigvals | eigvals |
 | eigh | eigh | eigh |
@@ -49,6 +36,11 @@
 | eigvals_banded | | |
 | eigh_tridiagonal | | |
 | eigvalsh_tridiagonal | | |
+
+## Decompositions
+
+| scipy.linalg | numpy.linalg | numo-linalg-alt |
+| ---------- | ---------- | ---------- |
 | lu | | lu |
 | lu_factor | | lu_fact |
 | lu_solve | | lu_solv |
@@ -77,6 +69,11 @@
 | hessenberg | | hessenberg |
 | cdf2rdf | | |
 | cossin | | |
+
+## Matrix Functions
+
+| scipy.linalg | numpy.linalg | numo-linalg-alt |
+| ---------- | ---------- | ---------- |
 | expm | | expm |
 | logm | | |
 | cosm | | cosm |
@@ -91,12 +88,27 @@
 | expm_frechet | | |
 | expm_cond | | |
 | fractional_matrix_power | | |
+
+## Matrix Equation Solvers
+
+| scipy.linalg | numpy.linalg | numo-linalg-alt |
+| ---------- | ---------- | ---------- |
 | solve_sylvester | | |
 | solve_continuous_are | | |
 | solve_discrete_are | | |
 | solve_continuous_lyapunov | | |
 | solve_discrete_lyapunov | | |
+
+## Sketches and Random Projections
+
+| scipy.linalg | numpy.linalg | numo-linalg-alt |
+| ---------- | ---------- | ---------- |
 | clarkson_woodruff_transform | | |
+
+## Special Matrices
+
+| scipy.linalg | numpy.linalg | numo-linalg-alt |
+| ---------- | ---------- | ---------- |
 | block_diag | | |
 | circulant | | |
 | companion | | |
@@ -113,3 +125,28 @@
 | pascal | | |
 | invpascal | | |
 | toeplitz | | |
+
+## Others
+
+| scipy.linalg | numpy.linalg | numo-linalg-alt |
+| ---------- | ---------- | ---------- |
+| | | dot |
+| | | cho_inv |
+| | | lu_inv |
+| | multi_dot | |
+| | vec_dot | |
+| | matmul | matmul |
+| | tensordot | |
+| | matrix_power | matrix_power |
+| | cross | |
+| | outer | |
+| | matrix_norm | |
+| | vector_norm | |
+| | cond | cond |
+| | matrix_rank | matrix_rank |
+| | slogdet | slogdet |
+| | trace | |
+| | tensorsolve | |
+| | tensorinv | |
+| | diagonal | |
+| | matrix_transpose | |

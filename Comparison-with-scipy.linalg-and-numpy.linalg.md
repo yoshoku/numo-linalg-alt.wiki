@@ -75,15 +75,15 @@
 | scipy.linalg | numpy.linalg | numo-linalg-alt |
 | ---------- | ---------- | ---------- |
 | expm | | expm |
-| logm | | |
+| logm | | logm |
 | cosm | | cosm |
 | sinm | | sinm |
 | tanm | | tanm |
 | coshm | | coshm |
 | sinhm | | sinhm |
 | tanhm | | tanhm |
-| signm | | |
-| sqrtm | | |
+| signm | | signm |
+| sqrtm | | sqrtm |
 | funm | | |
 | expm_frechet | | |
 | expm_cond | | |

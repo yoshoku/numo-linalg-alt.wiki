@@ -15,7 +15,7 @@
 | lstsq | lstsq | lstsq |
 | pinv | pinv | pinv |
 | pinvh | | |
-| kron | (numpy.kron) | (Numo::NArray.kron) |
+| kron (will be removed on v1.17.0) | (numpy.kron) | (Numo::NArray.kron) |
 | khatri_rao | | |
 | orthogonal_procrustes | | orthogonal_procrustes |
 | matrix_balance | | matrix_balance |

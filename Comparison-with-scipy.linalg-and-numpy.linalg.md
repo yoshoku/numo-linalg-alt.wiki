@@ -4,8 +4,8 @@
 | ---------- | ---------- | ---------- |
 | inv | inv | inv |
 | solve | solve | solve |
-| solve_banded | | |
-| solveh_banded | | |
+| solve_banded | | solve_banded |
+| solveh_banded | | solveh_banded |
 | solve_circulant | | |
 | solve_triangular | | solve_triangular |
 | solve_toeplitz | | |
@@ -46,15 +46,15 @@
 | lu_solve | | lu_solv |
 | svd | svd | svd |
 | svdvals | svdvals | svdvals |
-| diagsvd | | |
+| diagsvd | | diagsvd |
 | orth | | orth |
 | null_space | | null_space |
 | ldl | | ldl |
 | cholesky | cholesky | cholesky |
-| cholesky_banded | | |
+| cholesky_banded | | cholesky_banded |
 | cho_factor | | cho_fact |
 | cho_solve | | cho_solve |
-| cho_solve_banded | | |
+| cho_solve_banded | | cho_solve_banded |
 | polar | | polar |
 | qr | qr | qr |
 | qr_multiply | | |

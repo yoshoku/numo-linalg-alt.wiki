@@ -32,10 +32,10 @@
 | eigvals | eigvals | eigvals |
 | eigh | eigh | eigh |
 | eigvalsh | eigvalsh | eigvalsh |
-| eig_banded | | |
-| eigvals_banded | | |
-| eigh_tridiagonal | | |
-| eigvalsh_tridiagonal | | |
+| eig_banded | | eig_banded |
+| eigvals_banded | | eigvals_banded |
+| eigh_tridiagonal | | eigh_tridiagonal |
+| eigvalsh_tridiagonal | | eigvalsh_tridiagonal |
 
 ## Decompositions
 
